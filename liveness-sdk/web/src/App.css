@@ -1,0 +1,78 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  background: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 640px;
+  height: 480px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.output_canvas {
+  width: 100%;
+  height: 100%;
+  transform: scaleX(-1);
+  /* Mirror effect */
+}
+
+.overlay {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.instruction-box {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.instruction-box h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.progress-bar {
+  width: 100px;
+  height: 6px;
+  background: #444;
+  border-radius: 3px;
+  margin: 0 auto 10px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: #00ff88;
+  transition: width 0.3s ease;
+}
+
+.status-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #aaa;
+}
+
+.footer {
+  margin-top: 20px;
+  color: #666;
+}
