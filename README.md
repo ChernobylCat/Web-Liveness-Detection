@@ -1,66 +1,32 @@
-# Outer Kilonova - Liveness Detection SDK
+﻿# Web Liveness Detection
 
-> 👤 **Web Liveness Detection** - A Rust (WASM) + TypeScript SDK for face liveness detection with anti-spoofing measures.
+demonstrates a high-performance Face Liveness Detection SDK built with Rust and WebAssembly, integrated into a modern Vue 3 application.
 
-## 📋 Overview
+## 🏗 Architecture
 
-Outer Kilonova provides a liveness detection SDK for web applications. It uses Rust compiled to WebAssembly for core detection logic and TypeScript for browser integration.
+- **SDK**: Rust compiled to WASM for intensive computer vision tasks (Blink detection, Head pose).
+- **App**: Vue 3 + Vite + TypeScript for the user interface.
 
----
+## 🛠 Tech Stack
 
-## 🛠️ Tech Stack
-
-| Component | Technology |
-|-----------|------------|
-| Core | Rust → WASM |
-| Frontend | TypeScript/Vite |
-| Detection | EAR (Eye Aspect Ratio) |
-| Anti-spoof | Active challenges |
-
----
-
-## 📁 Project Structure
-
-```
-outer-kilonova/
-├── liveness-sdk/        # Rust WASM core
-│   ├── src/
-│   │   └── lib.rs
-│   ├── Cargo.toml
-│   └── pkg/             # WASM output
-├── src/                 # TypeScript demo
-│   └── main.ts
-├── index.html
-├── vite.config.js
-└── package.json
-```
-
----
+- **Core**      : Rust (WASM)
+- **Frontend**  : Vue 3, Vite, Pinia
+- **Detection** : Eye Aspect Ratio (EAR) algorithm
 
 ## 🚀 Getting Started
 
+### Build SDK (WASM)
 ```bash
-# Build WASM
 cd liveness-sdk
 wasm-pack build --target web
+```
 
-# Run demo
-cd ..
+### Run App
+```bash
+# Root directory
 npm install
 npm run dev
 ```
-
----
-
-## ✨ Features
-
-- 👁️ Blink detection (EAR algorithm)
-- 🔄 Head pose estimation
-- 🎯 Active liveness challenges
-- 📱 30+ FPS on mobile
-- 🔒 Anti-spoofing measures
-
----
 
 ## 📄 License
 MIT
